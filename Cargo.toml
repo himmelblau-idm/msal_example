@@ -4,12 +4,12 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-libhimmelblau = { version = "0.8.33", features = ["developer", "on_behalf_of", "optional_mfa", "intune_portal_vers_selection", "set_timeout"] }
+libhimmelblau = { version = "0.8.48", features = ["developer", "on_behalf_of", "optional_mfa", "intune_portal_vers_selection", "set_timeout"] }
 tokio = { version = "1.35.1", features = ["full"] }
 openssl = "0.10.62"
 uuid = { version = "^1.4.1", features = [ "v4" ] }
 num-traits = "^0.2.17"
-kanidm-hsm-crypto = { version = "^0.3.2" }
+kanidm-hsm-crypto = { version = "^0.4.0" }
 rpassword = "7.3.1"
 anyhow = "1.0.83"
 reqwest = "0.12.4"
